@@ -18,16 +18,16 @@ npm run dev
 
 1. Залейте репозиторий на GitHub / GitLab.
 2. В [Cloudflare Dashboard](https://dash.cloudflare.com) → **Workers & Pages** → **Create** → **Pages** → подключите репозиторий.
-3. Настройки сборки:
-   - **Framework preset:** None
+3. Настройки:
    - **Build command:** пусто
-   - **Build output directory:** `/`
+   - **Deploy command:** `npx wrangler deploy`
+   - **Preview command:** `npx wrangler preview`
 4. Deploy.
 
 Из терминала, если установлен Wrangler и вы залогинены:
 
 ```bash
-npx wrangler pages deploy . --project-name backend-roadmap
+npx wrangler deploy
 ```
 
 ## Что внутри

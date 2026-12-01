@@ -1,0 +1,10 @@
+.git
+.gitignore
+.assetsignore
+README.md
+package.json
+wrangler.toml
+_headers
+.DS_Store
+node_modules
+.wrangler
