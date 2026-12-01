@@ -1,0 +1,9 @@
+{
+  "name": "backend-roadmap",
+  "private": true,
+  "description": "Интерактивный роадмап бэкенда: 22 недели Node.js / NestJS",
+  "scripts": {
+    "dev": "npx --yes serve . -p 4173",
+    "deploy": "npx --yes wrangler pages deploy . --project-name backend-roadmap"
+  }
+}

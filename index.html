@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Backend Roadmap — 22 недели Node.js / NestJS</title>
+    <meta
+      name="description"
+      content="Интерактивный роадмап бэкенда: сеть, Node.js, TypeScript, REST, PostgreSQL, Prisma, NestJS, Kafka, Redis, Docker и выпускной BFF."
+    />
+    <meta property="og:title" content="Backend Roadmap — 22 недели" />
+    <meta
+      property="og:description"
+      content="От сокета до продакшена. 8 фаз, 22 модуля, видео и задания."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <a class="logo" href="#/">
+          <span class="logo-mark">N</span>
+          <span class="logo-text">Backend Roadmap</span>
+        </a>
+        <input class="search" id="search" type="search" placeholder="Поиск модуля…" />
+        <nav class="nav">
+          <a href="#/" data-route="/" class="keep">Карта</a>
+          <a href="#/weeks" data-route="/weeks">Недели</a>
+          <a href="#/project" data-route="/project">Проект</a>
+          <div class="progress-pill" id="progressPill" title="Пройденные модули">
+            <span class="ring"></span>
+            <span class="pct">0/22</span>
+          </div>
+        </nav>
+      </header>
+
+      <main id="view"></main>
+
+      <footer class="footer">
+        <div class="wrap">
+          Статический сайт для Cloudflare Pages. Прогресс хранится только в вашем браузере.
+        </div>
+      </footer>
+    </div>
+
+    <div class="drawer-bg" id="drawerBg"></div>
+    <aside class="drawer" id="drawer">
+      <div class="drawer-inner" id="drawerInner"></div>
+    </aside>
+    <div class="lightbox" id="lightbox">
+      <button class="x" type="button" aria-label="Закрыть">×</button>
+      <div class="frame"></div>
+    </div>
+
+    <script src="./assets/data.js"></script>
+    <script src="./assets/app.js"></script>
+  </body>
+</html>
